@@ -1,3 +1,9 @@
+## Repository Structure
+
+- Task_1_Iris_Classification/
+- Task_2_California_Housing_Regression/
+- README.md
+
 \# Datheon Machine Learning \& Data Science Internship
 
 
