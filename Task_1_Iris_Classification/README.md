@@ -1,36 +1,36 @@
-\# Iris Flower Classification using Machine Learning
+# Iris Flower Classification using Machine Learning
 
 
 
-\*\*Datheon Academy – Machine Learning \& Data Science Internship | Batch 01\*\*
+**Datheon Academy – Machine Learning & Data Science Internship | Batch 01**
 
 
 
-\## Project Overview
+## Project Overview
 
 A supervised machine learning project to classify Iris flowers into Setosa, Versicolor, and Virginica using Logistic Regression and Decision Tree algorithms.
 
 
 
-\## Dataset
+## Dataset
 
-\- Records: 150
+- Records: 150
 
-\- Input Features: 4
+- Input Features: 4
 
-\- Target: species
+- Target: species
 
-\- Missing Values: 0
+- Missing Values: 0
 
 
 
-\## Technologies
+## Technologies
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.
 
 
 
-\## Workflow
+## Workflow
 
 1\. Dataset Loading
 
@@ -58,7 +58,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook.
 
 
 
-\## Model Performance
+## Model Performance
 
 
 
@@ -76,41 +76,41 @@ Both models correctly classified 28 out of 30 test samples.
 
 
 
-\## Visualizations
+## Visualizations
 
 
 
-\### Pairplot
+### Pairplot
 
 !\[Pairplot](pairplot.png)
 
 
 
-\### Correlation Heatmap
+### Correlation Heatmap
 
-!\[Correlation Heatmap](correlation\_heatmap.png)
-
-
-
-\### Confusion Matrix
-
-!\[Confusion Matrix](confusion\_matrix.png)
+!\[Correlation Heatmap](correlation_heatmap.png)
 
 
 
-\### Model Comparison
+### Confusion Matrix
 
-!\[Model Comparison](model\_comparison.png)
-
-
-
-\### Decision Boundary
-
-!\[Decision Boundary](decision\_boundary.png)
+!\[Confusion Matrix](confusion_matrix.png)
 
 
 
-\## How to Run
+### Model Comparison
+
+!\[Model Comparison](model_comparison.png)
+
+
+
+### Decision Boundary
+
+!\[Decision Boundary](decision_boundary.png)
+
+
+
+## How to Run
 
 
 
@@ -124,17 +124,17 @@ jupyter notebook
 
 
 
-Open `iris\_classification.ipynb` and execute the cells.
+Open `iris_classification.ipynb` and execute the cells.
 
 
 
-\## Conclusion
+## Conclusion
 
 Both classification models achieved 93.33% accuracy on the test dataset.
 
 
 
-\*\*Datheon Academy – Machine Learning \& Data Science Internship\*\*
+**Datheon Academy – Machine Learning & Data Science Internship**
 
 
 
